@@ -44,7 +44,7 @@
 16. Удалить платеж
  
 # Экраны
-![](https://lh6.googleusercontent.com/ainDHk5yYO9AnBE9WWyBQ02oAxUlbM9j12qK7hc7XtPkAhzGTFwG736BEpXWbpEHwByMcLs5wKWmKJ3NNF1szC2PeUWDyoQAUbBW=w1920-h888-rw)
+![](https://lh3.googleusercontent.com/uwhqgeLTLB0SIOTreIUrGiHgtG39BdUUx67nxvbOpygeMrpZJiQKXY_R8yLW6KhxxfUWWrdV_RTQirPyUZj0w7Qf6OyvIuS9PqCm=w1557-h857-rw)
 ## Home
 По умолчанию на главном экране выводится расписание занятий (в том числе отмененные занятия) групп с возможностью прокрутки по дням. Отмененные и назначенные занятия имеют специальные отметки.
 
