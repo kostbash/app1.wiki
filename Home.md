@@ -30,7 +30,7 @@
 * **Платеж**: дата, ученик, сумма
 * **Участие в группе**: ученик, группа, дата создания участия, дата отмены участия, цена за час
 
-![](https://lh3.googleusercontent.com/zGKxm-Oi_X9ReIOVY7ZI1OfWPAF7FEuE8_svgmhUH69naixC5FdBhyq686qowQtBNtXTmhSuitcDcIK_48z3L_FYlnfMNvpJ86r_=w1920-h888-rw)
+![](https://lh3.googleusercontent.com/1fxGQDvMmw3PsKgXyAnGgzcwJH8BQ2eMepReD5FiaxldflI-DbfKz1WtdONo54qQd-xZrMjDqiV76jc=w1557-h857-rw)
 
 # Проектирование взаимодействия
 Основная ценность приложения в том, что можно моментально получить сумму кто кому сколько должен. Значит доступ к балансу каждого ученика должен быть очень быстрый. Попутно мы получаем дополнительную ценность возможность просмотреть расписания занятий.
