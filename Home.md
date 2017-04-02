@@ -19,7 +19,7 @@
 
 Во время проведения занятия репетитор должен иметь возможность отметить кто из учеников группы посетил занятие. 
 
-![](https://lh3.googleusercontent.com/uwhqgeLTLB0SIOTreIUrGiHgtG39BdUUx67nxvbOpygeMrpZJiQKXY_R8yLW6KhxxfUWWrdV_RTQirPyUZj0w7Qf6OyvIuS9PqCm=w1557-h857-rw)
+![](https://lh3.googleusercontent.com/8Bu4112QxKmH4_aCrMi_x30p2MT-35Zf8VF4vc082R29aRx1VdNILZPtEbyTt4gAVcQpVHg_tAoJ-KM=w1557-h857-rw)
 
 # Проектирование взаимодействия
 Основная задача обеспечить моментальный доступ к балансу любого ученика. Так как для расчета баланса (см. алгоритм расчета баланса) нужно знать все о занятиях и посещениях, то попутно мы получаем дополнительную ценность: возможность просмотреть расписания занятий.
