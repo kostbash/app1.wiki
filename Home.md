@@ -44,7 +44,7 @@
 16. Удалить платеж
  
 # Экраны
-![](https://lh3.googleusercontent.com/uwhqgeLTLB0SIOTreIUrGiHgtG39BdUUx67nxvbOpygeMrpZJiQKXY_R8yLW6KhxxfUWWrdV_RTQirPyUZj0w7Qf6OyvIuS9PqCm=w1557-h857-rw)
+![](https://github.com/kostbash/app1/blob/master/req/app1_screens.jpg?raw=true)
 ## Home
 По умолчанию на главном экране выводится расписание занятий (в том числе отмененные занятия) групп с возможностью прокрутки по дням. Отмененные и назначенные занятия имеют специальные отметки.
 
